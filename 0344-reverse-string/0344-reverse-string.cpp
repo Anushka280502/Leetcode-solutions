@@ -1,6 +1,13 @@
 class Solution {
 public:
     void reverseString(vector<char>& s) {
-        return reverse(s.begin(),s.end());
+        int n=s.size();
+        int t;
+        for(int i=0;i<n/2;i++){
+            t=s[i];
+            s[i]=s[n-i-1];
+            s[n-i-1]=t;
+        }
+        
     }
 };
