@@ -15,7 +15,7 @@ public:
                 fr.push_back(i.second);
             }
             sort(fr.begin(),fr.end());
-            for(int i=0;i<fr.size()-k;i++){
+            for(int i=0;i<f.size()-k;i++){
                 ans+=fr[i];
             }
         return ans;
