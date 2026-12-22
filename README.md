@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/Anushka280502/Leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/Anushka280502/Leetcode-solutions/tree/master/0389-find-the-difference) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Anushka280502/Leetcode-solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Anushka280502/Leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Anushka280502/Leetcode-solutions/tree/master/3718-smallest-missing-multiple-of-k) |
 ## Math
 |  |
@@ -180,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Anushka280502/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Anushka280502/Leetcode-solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/Anushka280502/Leetcode-solutions/tree/master/0389-find-the-difference) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Anushka280502/Leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -213,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0709-to-lower-case](https://github.com/Anushka280502/Leetcode-solutions/tree/master/0709-to-lower-case) |
 | [1768-merge-strings-alternately](https://github.com/Anushka280502/Leetcode-solutions/tree/master/1768-merge-strings-alternately) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Anushka280502/Leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Anushka280502/Leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Queue
 |  |
 | ------- |
@@ -222,10 +225,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0383-ransom-note](https://github.com/Anushka280502/Leetcode-solutions/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Anushka280502/Leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Anushka280502/Leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
 |  |
 | ------- |
 | [0680-valid-palindrome-ii](https://github.com/Anushka280502/Leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Anushka280502/Leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Geometry
 |  |
 | ------- |
