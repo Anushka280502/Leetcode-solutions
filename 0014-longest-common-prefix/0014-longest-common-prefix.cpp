@@ -22,7 +22,7 @@ public:
                 }
                 i++;
             }
-            a+=strs[0][j];
+            a+=c[j];
                 j++;
         }
      return a;
