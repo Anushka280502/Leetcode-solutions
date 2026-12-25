@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/Anushka280502/Leetcode-solutions/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Anushka280502/Leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/Anushka280502/Leetcode-solutions/tree/master/0389-find-the-difference) |
+| [0859-buddy-strings](https://github.com/Anushka280502/Leetcode-solutions/tree/master/0859-buddy-strings) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Anushka280502/Leetcode-solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Anushka280502/Leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Anushka280502/Leetcode-solutions/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -219,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0680-valid-palindrome-ii](https://github.com/Anushka280502/Leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
 | [0709-to-lower-case](https://github.com/Anushka280502/Leetcode-solutions/tree/master/0709-to-lower-case) |
 | [0796-rotate-string](https://github.com/Anushka280502/Leetcode-solutions/tree/master/0796-rotate-string) |
+| [0859-buddy-strings](https://github.com/Anushka280502/Leetcode-solutions/tree/master/0859-buddy-strings) |
 | [1768-merge-strings-alternately](https://github.com/Anushka280502/Leetcode-solutions/tree/master/1768-merge-strings-alternately) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Anushka280502/Leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Anushka280502/Leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
